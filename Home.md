@@ -1,4 +1,4 @@
-Temporary home of the API documentation for the [derwen.ai/api/](https://derwen.ai/apidocs) clientele services related to Chwedl.
+API documentation for the [derwen.ai/api/](https://derwen.ai/apidocs) clientele services related to Chwedl and other products by Derwen, Inc.
 
 * [OpenAPI interactive spec](https://derwen.ai/apidocs/)
 * [terms of service, privacy policy, ethics, security, etc.](https://derwen.ai/policy)
